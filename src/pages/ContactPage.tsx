@@ -82,7 +82,7 @@ export function ContactPage() {
               <h2 className="mb-6 border-b border-safety-orange pb-4 font-heading text-2xl font-semibold">Our Presence</h2>
               <div className="space-y-7">
                 <div className="flex gap-4"><MapPin className="mt-1 size-5 shrink-0 text-safety-orange" /><div><p className="mb-1 font-label text-steel-gray">Headquarters</p><p className="leading-7">Office 601<br />6th Floor, Al Nasr Tower A<br />Westbay, Doha, Qatar</p></div></div>
-                <div className="flex gap-4"><Phone className="mt-1 size-5 shrink-0 text-safety-orange" /><div><p className="mb-1 font-label text-steel-gray">Direct Line</p><a href="tel:+97433029206">+974 3302 9206</a><p className="mt-1 text-sm text-steel-gray">Sun-Thu: 8:00 AM - 5:00 PM</p></div></div>
+                <div className="flex gap-4"><Phone className="mt-1 size-5 shrink-0 text-safety-orange" /><div><p className="mb-1 font-label text-steel-gray">Direct Line</p><a href="tel:+97444212427">+974 4421 2427</a><p className="mt-1 text-sm text-steel-gray">Sun-Thu: 8:00 AM - 5:00 PM</p></div></div>
                 <div className="flex gap-4"><Mail className="mt-1 size-5 shrink-0 text-safety-orange" /><div><p className="mb-1 font-label text-steel-gray">Email Communications</p><a className="block hover:text-safety-orange" href="mailto:info@qtrixglobal.com">info@qtrixglobal.com</a><a className="block text-sm text-steel-gray hover:text-safety-orange" href="mailto:sales@qtrixglobal.com">sales@qtrixglobal.com</a></div></div>
               </div>
             </div>
@@ -107,7 +107,7 @@ export function ContactPage() {
               <input className="sr-only" aria-hidden="true" autoComplete="off" name="website" tabIndex={-1} />
               <button className="button-link w-full bg-industrial-navy text-white hover:bg-black disabled:cursor-wait disabled:opacity-60" disabled={callbackState === 'sending'} type="submit">{callbackState === 'sending' ? 'Sending...' : 'Call Me Back'}</button>
               {callbackState === 'success' && <p className="mt-3 text-sm font-semibold text-industrial-navy" role="status">Your callback request has been sent.</p>}
-              {callbackState === 'error' && <p className="mt-3 text-sm font-semibold text-red-700" role="alert">Could not send. Please call +974 3302 9206.</p>}
+              {callbackState === 'error' && <p className="mt-3 text-sm font-semibold text-red-700" role="alert">Could not send. Please call +974 4421 2427.</p>}
             </form>
 
             <div className="relative h-72 overflow-hidden rounded-lg border border-outline-variant shadow-sm">

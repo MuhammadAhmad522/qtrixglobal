@@ -26,7 +26,7 @@ export function Footer() {
             <a className="footer-icon" href="mailto:info@qtrixglobal.com" aria-label="Email Qtrix Global">
               <AtSign aria-hidden="true" className="size-4" />
             </a>
-            <a className="footer-icon" href="tel:+97433029206" aria-label="Call Qtrix Global at +974 3302 9206">
+            <a className="footer-icon" href="tel:+97444212427" aria-label="Call Qtrix Global at +974 4421 2427">
               <Phone aria-hidden="true" className="size-4" />
             </a>
           </div>

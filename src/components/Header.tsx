@@ -145,11 +145,11 @@ export function Header() {
                 <ArrowRight aria-hidden="true" className="size-4" />
               </ButtonLink>
               <p className="mb-3 font-label text-steel-gray">Direct assistance</p>
-              <a className="flex items-center gap-3 text-sm font-semibold text-industrial-navy hover:text-safety-orange" href="tel:+97433029206">
+              <a className="flex items-center gap-3 text-sm font-semibold text-industrial-navy hover:text-safety-orange" href="tel:+97444212427">
                 <span className="flex size-9 items-center justify-center rounded-md bg-white text-safety-orange shadow-sm">
                   <Phone aria-hidden="true" className="size-4" />
                 </span>
-                +974 3302 9206
+                +974 4421 2427
               </a>
             </div>
           </aside>
